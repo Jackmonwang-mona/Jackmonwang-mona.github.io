@@ -170,6 +170,21 @@ p {
   margin: 6px 0;
 }
 
+.seminar-list {
+  padding-left: 20px;
+}
+
+.seminar-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 24px;
+}
+
+.seminar-list li span {
+  margin-left: auto;
+  white-space: nowrap;
+}
 
 /* =========================
    Footer / Album
